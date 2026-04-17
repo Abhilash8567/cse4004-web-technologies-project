@@ -1,0 +1,47 @@
+[
+  {
+    "unit": "Unit 1",
+    "title": "Introduction to Computer Architecture",
+    "topics": [
+      "Basic computer organization",
+      "Performance metrics",
+      "Functional units of a computer"
+    ]
+  },
+  {
+    "unit": "Unit 2",
+    "title": "Binary Systems and Arithmetic",
+    "topics": [
+      "Binary, octal, decimal, hexadecimal conversions",
+      "Signed numbers and complements",
+      "Binary arithmetic and overflow"
+    ]
+  },
+  {
+    "unit": "Unit 3",
+    "title": "Microprocessor Fundamentals",
+    "topics": [
+      "8086 architecture",
+      "Registers and flags",
+      "Addressing modes"
+    ]
+  },
+  {
+    "unit": "Unit 4",
+    "title": "Memory and I/O",
+    "topics": [
+      "Memory hierarchy",
+      "Cache basics",
+      "I/O organization"
+    ]
+  },
+  {
+    "unit": "Unit 5",
+    "title": "Pipelining and Control",
+    "topics": [
+      "Instruction cycle",
+      "Pipelining concepts",
+      "Control unit basics"
+    ]
+  }
+]

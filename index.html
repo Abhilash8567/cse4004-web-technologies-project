@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTech Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand-mark">WT</div>
+        <div>
+          <h1>WebTech Hub</h1>
+          <p>CSE4004 course portal for learning and practice</p>
+        </div>
+      </div>
+
+      <nav class="top-nav">
+        <a href="#home">Home</a>
+        <a href="#overview">Overview</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="#labs">Lab Exercises</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#videos">Videos</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow">CSE4004 | Web Technologies</span>
+          <h2>Learn Web Technologies through HTML, CSS, JavaScript, MongoDB, ES6, ReactJS, and practical web development.</h2>
+          <p>
+            This portal is designed around your syllabus and keeps the same clean academic look as the reference website,
+            with a stronger visual style and sections for course information, lab work, quizzes, videos, and module-wise PPT downloads.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#overview">Explore Course</a>
+            <a class="btn btn-secondary" href="#videos">Watch Videos</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-badge">Course Snapshot</div>
+          <h3>Embedded Theory and Lab</h3>
+          <p>45 instruction hours covering HTML, CSS, JavaScript, AJAX, MongoDB, ES6, ReactJS, and practical full stack development skills.</p>
+          <a class="btn btn-primary" href="#syllabus">View Modules</a>
+        </div>
+      </section>
+
+      <section class="grid-sections" id="overview">
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <span class="section-tag">Course Details</span>
+              <h3>Overview</h3>
+            </div>
+          </div>
+          <div id="course-overview" class="info-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <span class="section-tag">Objectives</span>
+              <h3>What You Will Learn</h3>
+            </div>
+          </div>
+          <div id="course-objectives" class="info-list"></div>
+        </section>
+      </section>
+
+      <section class="panel login-panel" id="login">
+        <div>
+          <span class="section-tag">Student Access</span>
+          <h3>Login with your Gmail address</h3>
+          <p>
+            This starter uses Gmail-address validation for simplicity. Later, you can upgrade it to official Google OAuth.
+          </p>
+        </div>
+
+        <form id="login-form" class="card-form">
+          <label>
+            Name
+            <input type="text" id="name" placeholder="Enter your name" required>
+          </label>
+          <label>
+            Gmail Address
+            <input type="email" id="email" placeholder="example@gmail.com" required>
+          </label>
+          <button class="btn btn-primary" type="submit">Continue</button>
+          <p class="status-text" id="login-status"></p>
+        </form>
+      </section>
+
+      <section class="grid-sections">
+        <section class="panel" id="syllabus">
+          <div class="section-head">
+            <div>
+              <span class="section-tag">Course Roadmap</span>
+              <h3>Syllabus Modules</h3>
+            </div>
+          </div>
+          <p class="muted">Click any module to read a short introduction and download its PPT.</p>
+          <div id="syllabus-list" class="syllabus-list"></div>
+        </section>
+      </section>
+
+      <section class="grid-sections">
+        <section class="panel" id="labs">
+          <div class="section-head">
+            <div>
+              <span class="section-tag">Practical Work</span>
+              <h3>Lab Exercises</h3>
+            </div>
+          </div>
+          <div id="lab-exercises" class="materials-list"></div>
+        </section>
+      </section>
+
+      <section class="panel" id="quiz">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Practice</span>
+            <h3>Interactive Quiz</h3>
+          </div>
+          <button id="start-quiz" class="btn btn-secondary">Load 10 Questions</button>
+        </div>
+        <p class="muted">
+          The system stores which questions a user has already seen and tries to show different ones on the next attempt.
+        </p>
+        <form id="quiz-form" class="quiz-list"></form>
+        <div class="quiz-actions">
+          <button id="submit-quiz" class="btn btn-primary" type="button">Submit Quiz</button>
+          <p id="quiz-result" class="status-text"></p>
+        </div>
+      </section>
+
+      <section class="panel admin-panel" id="videos">
+        <div>
+          <span class="section-tag">Video Learning</span>
+          <h3>Helpful YouTube videos for each module</h3>
+          <p>
+            This section gives students an extra way to learn each module through videos, playlists, and guided tutorials.
+          </p>
+        </div>
+        <div id="video-resources" class="materials-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

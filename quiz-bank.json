@@ -1,0 +1,222 @@
+[
+  {
+    "id": "q1",
+    "question": "Which unit performs arithmetic and logic operations?",
+    "options": [
+      "ALU",
+      "CU",
+      "Cache",
+      "Bus"
+    ],
+    "answer": "ALU"
+  },
+  {
+    "id": "q2",
+    "question": "Which number system uses base 2?",
+    "options": [
+      "Decimal",
+      "Binary",
+      "Octal",
+      "Hexadecimal"
+    ],
+    "answer": "Binary"
+  },
+  {
+    "id": "q3",
+    "question": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Program Unit",
+      "Central Program Utility",
+      "Control Process Unit"
+    ],
+    "answer": "Central Processing Unit"
+  },
+  {
+    "id": "q4",
+    "question": "Which memory is fastest?",
+    "options": [
+      "Hard Disk",
+      "RAM",
+      "Registers",
+      "DVD"
+    ],
+    "answer": "Registers"
+  },
+  {
+    "id": "q5",
+    "question": "What is the full form of CU?",
+    "options": [
+      "Control Unit",
+      "Cache Unit",
+      "Central Unit",
+      "Core Unit"
+    ],
+    "answer": "Control Unit"
+  },
+  {
+    "id": "q6",
+    "question": "8086 is a type of:",
+    "options": [
+      "Compiler",
+      "Microprocessor",
+      "Printer",
+      "Network"
+    ],
+    "answer": "Microprocessor"
+  },
+  {
+    "id": "q7",
+    "question": "Which of these is volatile memory?",
+    "options": [
+      "ROM",
+      "SSD",
+      "RAM",
+      "DVD"
+    ],
+    "answer": "RAM"
+  },
+  {
+    "id": "q8",
+    "question": "Pipelining improves:",
+    "options": [
+      "Throughput",
+      "Screen size",
+      "Storage space",
+      "File names"
+    ],
+    "answer": "Throughput"
+  },
+  {
+    "id": "q9",
+    "question": "Cache memory is placed between:",
+    "options": [
+      "CPU and main memory",
+      "Keyboard and monitor",
+      "ALU and register only",
+      "Hard disk and printer"
+    ],
+    "answer": "CPU and main memory"
+  },
+  {
+    "id": "q10",
+    "question": "Binary addition of 1 + 1 is:",
+    "options": [
+      "0",
+      "1",
+      "10",
+      "11"
+    ],
+    "answer": "10"
+  },
+  {
+    "id": "q11",
+    "question": "Which component stores the current instruction?",
+    "options": [
+      "Instruction Register",
+      "Stack Pointer",
+      "Accumulator",
+      "Cache"
+    ],
+    "answer": "Instruction Register"
+  },
+  {
+    "id": "q12",
+    "question": "ROM is mainly used for:",
+    "options": [
+      "Temporary storage",
+      "Permanent firmware storage",
+      "Cooling the CPU",
+      "Increasing bandwidth"
+    ],
+    "answer": "Permanent firmware storage"
+  },
+  {
+    "id": "q13",
+    "question": "The brain of the computer is:",
+    "options": [
+      "Monitor",
+      "CPU",
+      "Keyboard",
+      "Mouse"
+    ],
+    "answer": "CPU"
+  },
+  {
+    "id": "q14",
+    "question": "Hexadecimal uses how many symbols?",
+    "options": [
+      "2",
+      "8",
+      "10",
+      "16"
+    ],
+    "answer": "16"
+  },
+  {
+    "id": "q15",
+    "question": "Which bus carries memory addresses?",
+    "options": [
+      "Address bus",
+      "Data bus",
+      "Control bus",
+      "System fan"
+    ],
+    "answer": "Address bus"
+  },
+  {
+    "id": "q16",
+    "question": "An instruction pipeline hazard can occur due to:",
+    "options": [
+      "Resource conflicts",
+      "Wallpaper size",
+      "Mouse clicks",
+      "Sound volume"
+    ],
+    "answer": "Resource conflicts"
+  },
+  {
+    "id": "q17",
+    "question": "The smallest storage element inside CPU is:",
+    "options": [
+      "Register",
+      "Hard disk",
+      "Tape",
+      "DVD"
+    ],
+    "answer": "Register"
+  },
+  {
+    "id": "q18",
+    "question": "Which of these is a secondary storage device?",
+    "options": [
+      "Cache",
+      "Hard Disk",
+      "Register",
+      "RAM"
+    ],
+    "answer": "Hard Disk"
+  },
+  {
+    "id": "q19",
+    "question": "What does I/O stand for?",
+    "options": [
+      "Input/Output",
+      "Internal/Outer",
+      "Input/Online",
+      "Instruction/Object"
+    ],
+    "answer": "Input/Output"
+  },
+  {
+    "id": "q20",
+    "question": "Two's complement is commonly used to represent:",
+    "options": [
+      "Characters",
+      "Negative numbers",
+      "Images",
+      "Web pages"
+    ],
+    "answer": "Negative numbers"
+  }
+]

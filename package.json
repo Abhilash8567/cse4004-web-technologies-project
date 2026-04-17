@@ -1,0 +1,16 @@
+{
+  "name": "coa-study-portal",
+  "version": "1.0.0",
+  "description": "A full-stack COA learning portal for Web Technologies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "web-technologies",
+    "computer-architecture",
+    "study-portal"
+  ],
+  "author": "pulag",
+  "license": "MIT"
+}
